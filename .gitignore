@@ -1,0 +1,10 @@
+.gradle/
+build/
+local.properties
+*.iml
+.idea/
+tools/engine.js
+# firma di rilascio: mai nel repository
+firma.properties
+*.jks
+*.keystore
